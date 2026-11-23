@@ -1,12 +1,12 @@
 {
-  "collected_at": "2026-11-16T11:22:00+00:00",
+  "collected_at": "2026-11-23T12:47:02+00:00",
   "account": {
     "login": "alirafiqmalik",
     "public_repositories": 71,
     "non_fork_repositories": 54,
     "forks": 17,
     "stars_on_non_forks": 2,
-    "followers": 17,
+    "followers": 16,
     "sources": [
       "https://api.github.com/users/alirafiqmalik",
       "https://api.github.com/users/alirafiqmalik/repos?type=owner&per_page=100"
@@ -36,8 +36,9 @@
       "repository": "alirafiqmalik/unity-hpc-controller",
       "source": "https://api.github.com/repos/alirafiqmalik/unity-hpc-controller/languages",
       "languages": {
-        "Python": 655640,
-        "Shell": 24796
+        "Python": 807114,
+        "Shell": 25290,
+        "TLA": 21078
       }
     },
     {
