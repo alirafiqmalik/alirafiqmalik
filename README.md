@@ -1,18 +1,23 @@
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-publications-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=Vw4_jN4AAAAJ&hl=en)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-alihamzamalik-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alihamzamalik/)
-[![Email](https://img.shields.io/badge/Email-ahmalik@umass.edu-8C1D40?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmalik@umass.edu)
-[![Website](https://img.shields.io/badge/Website-alihamzamalik.me-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white)](https://alihamzamalik.me/)
+# Hi, I'm Ali Hamza Malik 👋
+I'm a PhD candidate at UMass Amherst working on formal methods, AI and agentic systems, and quantum and systems security. I work on proving that complex software and autonomous systems hold up under real-world threats. Using these findings, I build verification tools and testing frameworks for complex systems to prove they are safe and reliable by catching subtle bugs and security flaws before they are ever shipped to production or to debug complex failures in live systems that serve real users and business operations. Most recently, I formally verified banking payment systems to catch [real-world security flaws](https://github.com/alirafiqmalik/ach-model-checking), designed and implemented a [user-side validator around Lean 4 kernel](https://github.com/alirafiqmalik/certified-confinement-acm-pqqs-26-artifacts) that verifies compiled quantum circuits on shared IBM QPU topologies for circuit-isolation properties, and open-source contributions to [LNReader](https://github.com/lnreader/lnreader/pulls?q=is%3Apr+author%3Aalirafiqmalik), a Light Novel Reader for Android.
+
 
 
 <img src="profile/banner.svg" width="100%" alt="Formal methods, security, and research systems - from models to reproducible evidence" />
 
-# Hi, I'm Ali 👋
 
-**Ali Hamza Malik · PhD Candidate at UMass Amherst · Formal methods, security & research systems**
 
-I investigate how banking, quantum, and communication systems can fail - and build tools to check their behavior. At the [Khwarizmi Lab](https://khwarizmilab.github.io/), I work with Muhammad Taqi Raza on security verification. My projects span theorem proving, protocol analysis, agent evaluation, local inference, and the hardware I started with.
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-publications-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)]()
+[![Email](https://img.shields.io/badge/Email-ahmalik@umass.edu-8C1D40?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmalik@umass.edu)
 
-[Research](#research--security) · [AI & HPC](#ai--research-computing) · [Tools](#developer--research-tools) · [Hardware](#hardware--embedded-systems) · [More projects](#more-projects)
+
+
+
+
+Affiliations:[Khwarizmi Lab](https://khwarizmilab.github.io/) | Advisor:[Taqi Raza](https://people.umass.edu/taqi/) 
+
+
+[Research](#research--security) | [AI & HPC](#ai--research-computing) | [Tools](#developer--research-tools) | [Hardware](#hardware--embedded-systems) | [More projects](#more-projects)
 
 ## Start here
 
