@@ -21,9 +21,9 @@ Affiliations:[Khwarizmi Lab](https://khwarizmilab.github.io/) | Advisor:[Taqi Ra
 
 ## Start here
 
-- 🔬 **[Certified Confinement](https://github.com/alirafiqmalik/certified-confinement-acm-pqqs-26-artifacts)** - Lean 4 proofs and reproducible checks for tenant confinement in quantum-cloud circuits. [Paper](https://doi.org/10.1145/3839338.3857240).
-- 🏦 **[Credit Without Debit](https://github.com/alirafiqmalik/ach-model-checking)** - the ACM CCS 2026 banking-protocol artifact: executable ACH models, invariant checks, and counterexamples.
-- 🖥️ **[unity-hpc-controller](https://github.com/alirafiqmalik/unity-hpc-controller)** - submit reproducible Slurm campaigns, recover interrupted attempts, and retrieve results incrementally.
+- 🔬 **[Certified Confinement](https://github.com/alirafiqmalik/certified-confinement-acm-pqqs-26-artifacts)** - A Lean 4 validator for tenant confinement checking for IBM quantum-cloud services
+- 🏦 **[Credit Without Debit](https://github.com/alirafiqmalik/ach-model-checking)** - model-based testing framework for ACH banking payment systems
+- 🖥️ **[unity-hpc-controller](https://github.com/alirafiqmalik/unity-hpc-controller)** - client-side cluster workload managers so i dont have to micromanage unity HPC Slurm
 - 🔀 **[local-model-router](https://github.com/alirafiqmalik/local-model-router)** - one local chat API for Ollama and Hugging Face, with heuristic routing, streaming, and a resource dashboard.
 - 🧪 **[agent-eval-hpc](https://github.com/alirafiqmalik/agent-eval-hpc)** - configurable agent trials using Harbor, Apptainer, and local model serving, with inspectable trajectories and scoring artifacts.
 - 📲 **[esim-research-tools](https://github.com/alirafiqmalik/esim-research-tools)** - inspect Android eSIMs, capture provisioning flows, generate protocol diagrams, and explore a local ecosystem simulator.
