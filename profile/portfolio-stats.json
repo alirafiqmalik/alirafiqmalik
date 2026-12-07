@@ -1,12 +1,12 @@
 {
-  "collected_at": "2026-11-30T13:43:59+00:00",
+  "collected_at": "2026-12-07T13:30:11+00:00",
   "account": {
     "login": "alirafiqmalik",
     "public_repositories": 74,
     "non_fork_repositories": 54,
     "forks": 20,
-    "stars_on_non_forks": 2,
-    "followers": 18,
+    "stars_on_non_forks": 5,
+    "followers": 17,
     "sources": [
       "https://api.github.com/users/alirafiqmalik",
       "https://api.github.com/users/alirafiqmalik/repos?type=owner&per_page=100"
@@ -45,11 +45,11 @@
       "repository": "alirafiqmalik/agent-eval-hpc",
       "source": "https://api.github.com/repos/alirafiqmalik/agent-eval-hpc/languages",
       "languages": {
-        "Python": 3055234,
-        "Shell": 2273716,
+        "Python": 3344937,
+        "Shell": 2274062,
         "Rust": 1424251,
         "Dockerfile": 20542,
-        "Makefile": 3300
+        "Makefile": 3524
       }
     },
     {
