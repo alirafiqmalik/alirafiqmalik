@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="742" viewBox="0 0 420 742" role="img" aria-labelledby="title desc">
 <title id="title">Ali Hamza Malik · GitHub overview</title>
-<desc id="desc">74 public repositories, 54 non-fork repositories, 5 stars on non-forks, 17 followers. Language bytes from 6 selected public repositories. Python: 56.5%; Shell: 24.7%; Rust: 14.7%; Lean: 2.7%; HTML: 0.3%; Other: 1.2% Collected 2026-12-07 UTC.</desc>
+<desc id="desc">74 public repositories, 54 non-fork repositories, 5 stars on non-forks, 17 followers. Language bytes from 6 selected public repositories. Python: 56.5%; Shell: 24.7%; Rust: 14.7%; Lean: 2.7%; HTML: 0.3%; Other: 1.2% Collected 2026-12-14 UTC.</desc>
 <defs><linearGradient id="accent"><stop stop-color="#3182ce"/><stop offset="1" stop-color="#14b8a6"/></linearGradient></defs>
 <rect x="1" y="1" width="418" height="740" rx="20" fill="#0d1424" stroke="#293850"/>
 <rect x="28" y="26" width="36" height="4" rx="2" fill="url(#accent)"/>
@@ -31,8 +31,8 @@
 <text x="28" y="418" font-size="12" fill="#a9bad3" font-weight="400" >6 repositories · Share of code bytes</text>
 <clipPath id="bar"><rect x="28" y="434" width="364" height="10" rx="5"/></clipPath>
 <rect x="28" y="434" width="364" height="10" rx="5" fill="#141f33"/>
-<rect x="28.000" y="434" width="205.502" height="10" fill="#3182ce" clip-path="url(#bar)"/>
-<rect x="233.502" y="434" width="90.079" height="10" fill="#0d9488" clip-path="url(#bar)"/>
+<rect x="28.000" y="434" width="205.504" height="10" fill="#3182ce" clip-path="url(#bar)"/>
+<rect x="233.504" y="434" width="90.078" height="10" fill="#0d9488" clip-path="url(#bar)"/>
 <rect x="323.582" y="434" width="53.396" height="10" fill="#8b5cf6" clip-path="url(#bar)"/>
 <rect x="376.978" y="434" width="9.729" height="10" fill="#d49b18" clip-path="url(#bar)"/>
 <rect x="386.707" y="434" width="1.066" height="10" fill="#e77734" clip-path="url(#bar)"/>
@@ -56,6 +56,6 @@
 <text x="47" y="645" font-size="13" fill="#edf4ff" font-weight="400" >Other</text>
 <text x="392" y="645" font-size="13" fill="#a9bad3" font-weight="600" text-anchor="end">1.2%</text>
 <path d="M28 697H392" stroke="#293850"/>
-<text x="28" y="720" font-size="11" fill="#a9bad3" font-weight="400" >Updated 2026-12-07 UTC</text>
+<text x="28" y="720" font-size="11" fill="#a9bad3" font-weight="400" >Updated 2026-12-14 UTC</text>
 <text x="392" y="720" font-size="11" fill="#a9bad3" font-weight="400" text-anchor="end">GitHub API</text>
 </g></svg>
