@@ -27,7 +27,7 @@ Affiliations:[Khwarizmi Lab](https://khwarizmilab.github.io/) | Advisor:[Taqi Ra
 - 🔀 **[local-model-router](https://github.com/alirafiqmalik/local-model-router)** - one local chat API for Ollama and Hugging Face, with heuristic routing, streaming, and a resource dashboard.
 and scoring artifacts.
 - 📲 **[esim-research-tools](https://github.com/alirafiqmalik/esim-research-tools)** - inspect Android eSIMs, capture provisioning flows, generate protocol diagrams, and explore a local ecosystem simulator.
-- 🔍 **[logic-locking-lab](https://github.com/alirafiqmalik/logic-locking-lab)** - gate-level circuit transformations, BENCH/Verilog conversion, and oracle-guided SAT attacks from my final-year research.
+- 🔍 **[logic-locking-lab](https://github.com/alirafiqmalik/logic-locking-lab)** - gate-level circuit transformations, BENCH/Verilog conversion, and oracle-guided SAT attacks
 
 ## Research & security
 
