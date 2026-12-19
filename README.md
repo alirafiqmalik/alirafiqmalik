@@ -49,7 +49,6 @@ Affiliations:[Khwarizmi Lab](https://khwarizmilab.github.io/) | Advisor:[Taqi Ra
 ## AI and research computing
 
 - 🧠 **[LogicTune](https://github.com/alirafiqmalik/LogicTune)**. Tried fine-tuning control policies with verifier feedback and wrote up why it failed.
-- 📚 **[NeetCode GPT](https://github.com/alirafiqmalik/neetcode-gpt)**. A small GPT model built from scratch for my machine learning coursework.
 
 ## Developer and research tools
 
@@ -95,10 +94,6 @@ All 66 public repositories as of October 27, 2026. [Browse the latest list](http
 <details>
 <summary><strong>Research references, reproductions, and archived notes</strong></summary>
 
-Check each repo for original credits and scope.
-
-- 🔐 **[KEMTLS / TLS 1.3 Tamarin](https://github.com/alirafiqmalik/KEMTLS-TLS13Tamarin-kem-auth)**. Reference copy of KEMTLS protocol models based on TLS13Tamarin.
-- 🔒 **[neos](https://github.com/alirafiqmalik/neos)**. Copy of Kaveh Shamsi's circuit obfuscation and deobfuscation toolset.
 - 🧮 **[SAT Sources](https://github.com/alirafiqmalik/SAT_src)**. Build workspace with SAT solvers and logic-locking test circuits.
 - 🔗 **[Repeater Chain Optimisation](https://github.com/alirafiqmalik/RepeaterchainOptimisation)**. Quantum repeater optimization code with paper reproduction configs.
 - ⚛️ **[simQKD](https://github.com/alirafiqmalik/simQKD)**. Saved QKD simulator links, reference code, and notes.
@@ -109,31 +104,8 @@ Check each repo for original credits and scope.
 
 <details>
 <summary><strong>Public forks</strong></summary>
-
-- 📡 **[5GReasoner](https://github.com/alirafiqmalik/5GReasoner)**. Tool for formally checking 5G mobile protocols.
-- 🧠 **[ProtocolGPT](https://github.com/alirafiqmalik/ProtocolGPT)**. Uses LLMs to extract protocol state machines from code.
-- ⚛️ **[queer](https://github.com/alirafiqmalik/queer)**. Simulations for quantum network routing.
-- 🖼️ **[Swin Transformer Semantic Segmentation](https://github.com/alirafiqmalik/Swin-Transformer-Semantic-Segmentation)**. Upstream Swin Transformer code for image segmentation.
-- ⚡ **[Model Optimizer](https://github.com/alirafiqmalik/Model-Optimizer)**. NVIDIA's toolkit for shrinking and speeding up AI models.
-- 🔀 **[NIXL](https://github.com/alirafiqmalik/nixl)**. NVIDIA's fast data transfer library for AI inference.
-- 📚 **[Reasoning from Scratch](https://github.com/alirafiqmalik/reasoning-from-scratch)**. Step-by-step PyTorch guide to building a reasoning model.
-- ⌨️ **[Claude Code](https://github.com/alirafiqmalik/claude-code)**. Coding agent that runs in your terminal.
-- 🤖 **[TinyAGI](https://github.com/alirafiqmalik/tinyagi)**. Tool for coordinating teams of AI agents.
-- 💼 **[Career Ops](https://github.com/alirafiqmalik/career-ops)**. Local workflows for tracking job searches and applications.
-- 🧰 **[MixtapeTools](https://github.com/alirafiqmalik/MixtapeTools)**. Helper tools for coding, teaching, and slides.
 - 📖 **[LNReader](https://github.com/alirafiqmalik/lnreader)**. Android app for reading light novels.
 - 🏛️ **[Khwarizmi Lab Website](https://github.com/alirafiqmalik/KhwarizmiLab.github.io)**. Website for the Khwarizmi Lab.
-
-</details>
-
-<details>
-<summary><strong>Profile, site history, and placeholders</strong></summary>
-
-- 👋 **[This Profile](https://github.com/alirafiqmalik/alirafiqmalik)**. This README and its local stats script.
-- 🎨 **[Website Prototype](https://github.com/alirafiqmalik/new_website_version_temp)**. Earlier draft of my portfolio website UI.
-- 🗄️ **[Archived Website](https://github.com/alirafiqmalik/_bkkup_old_alirafiqmalik.github.io)**. Backup of my old personal website.
-- ☁️ **[cloud-lab-project](https://github.com/alirafiqmalik/cloud-lab-project)**. Empty placeholder repo.
-- 🏗️ **[qfml-setup](https://github.com/alirafiqmalik/qfml-setup)**. Empty placeholder repo.
 
 </details>
 
