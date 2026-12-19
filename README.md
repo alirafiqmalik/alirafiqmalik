@@ -70,8 +70,6 @@ Affiliations:[Khwarizmi Lab](https://khwarizmilab.github.io/) | Advisor:[Taqi Ra
 
 ## More projects
 
-All 66 public repositories as of October 27, 2026. [Browse the latest list](https://github.com/alirafiqmalik?tab=repositories).
-
 <details>
 <summary><strong>Earlier software, signal processing, and coursework</strong></summary>
 
